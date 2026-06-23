@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SecureSite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dashboard-shell">
+    <header class="dashboard-header">
+      <div>
+        <p class="eyebrow">Dashboard</p>
+        <h1>Welcome back, <span id="profileName">User</span></h1>
+      </div>
+      <button id="logoutBtn" class="hero-btn hero-btn--ghost">Log out</button>
+    </header>
+
+    <section class="dashboard-grid">
+      <article class="dashboard-card">
+        <h2>Your profile</h2>
+        <p class="dashboard-text">Name: <strong id="profileFullName">Loading...</strong></p>
+        <p class="dashboard-text">Email: <strong id="profileEmail">Loading...</strong></p>
+        <p class="dashboard-text">Member since: <strong>Today</strong></p>
+      </article>
+
+      <article class="dashboard-card dashboard-card--accent">
+        <h2>Quick actions</h2>
+        <div class="action-grid">
+          <a class="action-card" href="#">View reports</a>
+          <a class="action-card" href="#">Account settings</a>
+          <a class="action-card" href="#">Security center</a>
+        </div>
+      </article>
+    </section>
+  </div>
+  <script>
+    async function fetchProfile() {
+      const response = await fetch('/api/profile');
+      if (response.status !== 200) {
+        window.location.href = 'index.html';
+        return;
+      }
+      const data = await response.json();
+      document.getElementById('profileName').textContent = data.firstName;
+      document.getElementById('profileFullName').textContent = `${data.firstName} ${data.lastName}`;
+      document.getElementById('profileEmail').textContent = data.email;
+    }
+
+    document.getElementById('logoutBtn').addEventListener('click', async () => {
+      await fetch('/api/logout', { method: 'POST' });
+      window.location.href = 'index.html';
+    });
+
+    fetchProfile();
+  </script>
+</body>
+</html>

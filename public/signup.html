@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | SecureSite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell page-shell--signup">
+    <div class="hero-panel hero-panel--signup">
+      <div class="hero-copy">
+        <span class="eyebrow">Join SecureSite</span>
+        <h1>Create your account in seconds</h1>
+        <p>Sign up now and enjoy the animated dashboard, secure login, and a modern website experience.</p>
+        <a class="hero-btn hero-btn--ghost" href="index.html">Already have an account?</a>
+      </div>
+      <div class="hero-image hero-image--signup">
+        <div class="glow-layer"></div>
+        <div class="device-card device-card--signup">
+          <div class="device-header"></div>
+          <div class="device-screen">
+            <div class="screen-blob screen-blob--signup"></div>
+            <div class="screen-text screen-text--signup"></div>
+            <div class="screen-line screen-line--signup"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="form-panel">
+      <div class="form-card">
+        <div class="form-heading">
+          <h2>Create a new account</h2>
+          <p>Use your email and a strong password to sign up.</p>
+        </div>
+        <form id="signupForm" class="form-grid">
+          <label>
+            First name
+            <input type="text" name="firstName" placeholder="Jane" required>
+          </label>
+          <label>
+            Last name
+            <input type="text" name="lastName" placeholder="Doe" required>
+          </label>
+          <label>
+            Email address
+            <input type="email" name="email" placeholder="hello@example.com" required>
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="••••••••" required>
+          </label>
+          <label>
+            Confirm password
+            <input type="password" name="confirmPassword" placeholder="••••••••" required>
+          </label>
+          <label class="checkbox-wrap checkbox-wrap--terms">
+            <input type="checkbox" name="agree" required>
+            <span>I agree to the <a href="#">Terms and Conditions</a></span>
+          </label>
+          <button type="submit" class="form-btn">Create account</button>
+        </form>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

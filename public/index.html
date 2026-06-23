@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SecureSite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="hero-panel">
+      <div class="hero-copy">
+        <span class="eyebrow">Welcome Back</span>
+        <h1>Beautifully animated login experience</h1>
+        <p>Sign in to access your dashboard and see your profile in a modern interface with animated graphics.</p>
+        <a class="hero-btn" href="signup.html">Create Account</a>
+      </div>
+      <div class="hero-image">
+        <div class="glow-layer"></div>
+        <div class="device-card">
+          <div class="device-header"></div>
+          <div class="device-screen">
+            <div class="screen-blob"></div>
+            <div class="screen-text"></div>
+            <div class="screen-line"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="form-panel">
+      <div class="form-card">
+        <div class="form-heading">
+          <h2>Login to your account</h2>
+          <p>Enter your registered email and password below.</p>
+        </div>
+        <form id="loginForm" class="form-grid">
+          <label>
+            Email address
+            <input type="email" name="email" placeholder="hello@example.com" required>
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="••••••••" required>
+          </label>
+          <div class="field-row">
+            <label class="checkbox-wrap">
+              <input type="checkbox" name="remember">
+              <span>Remember me</span>
+            </label>
+            <a class="link-text" href="signup.html">Create account</a>
+          </div>
+          <button type="submit" class="form-btn">Login</button>
+          <p class="form-note">Need help? Contact support at <a href="mailto:support@example.com">support@example.com</a>.</p>
+        </form>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
